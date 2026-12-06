@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { motion, useReducedMotion } from "framer-motion";
 import { Heart, MailOpen } from "lucide-react";
+import { HeartBurst } from "../../components/FloatingDecorations/FloatingDecorations";
 import { story } from "../../data/letterContent";
 import "./FinalSurprise.css";
 export default function FinalSurprise() {
@@ -12,11 +13,12 @@ export default function FinalSurprise() {
         <Heart className="final-heart" size={34} />
         <h2>{story.final.title}</h2>
         <button
-          className="primary"
+          className="primary heart-source"
           aria-expanded={open}
           aria-controls="final-note"
           onClick={() => setOpen(!open)}
         >
+          {open && <HeartBurst />}
           <MailOpen size={18} />
           {open ? "Fold my note" : story.final.button}{" "}
           <span aria-hidden="true">♡</span>

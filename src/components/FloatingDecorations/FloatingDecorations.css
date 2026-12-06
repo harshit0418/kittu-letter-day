@@ -41,3 +41,70 @@
   top: 71%;
   animation-delay: -4s;
 }
+
+.heart-source {
+  position: relative;
+}
+.heart-burst {
+  position: absolute;
+  z-index: 5;
+  top: 3px;
+  left: 50%;
+  pointer-events: none;
+}
+.mail-art > .heart-burst {
+  top: 53%;
+  left: 48%;
+}
+.heart-burst svg {
+  position: absolute;
+  left: -7px;
+  top: -7px;
+  width: 14px;
+  height: 14px;
+  stroke: #9d405d;
+  fill: #f3a1b5;
+  opacity: 0;
+  animation: scatter-hearts 680ms ease-out both;
+}
+.heart-burst svg:nth-child(even) {
+  width: 11px;
+  height: 11px;
+  fill: #fbd9dd;
+}
+@keyframes scatter-hearts {
+  0% { opacity: 0; transform: scale(.3); }
+  18% { opacity: 1; }
+  100% { opacity: 0; transform: translate(var(--x), var(--y)) rotate(var(--tilt)) scale(.9); }
+}
+.margin-hearts {
+  position: fixed;
+  inset: 76px 0 0;
+  z-index: 2;
+  overflow: hidden;
+  pointer-events: none;
+}
+.margin-hearts svg {
+  position: absolute;
+  left: clamp(2px, 1vw, 18px);
+  top: 38%;
+  width: clamp(11px, 1.35vw, 18px);
+  height: auto;
+  color: #b85a77;
+  fill: #f1b5c2;
+  opacity: 0;
+  animation: margin-heart-rise 8s ease-in-out infinite;
+}
+.margin-hearts svg:nth-child(even) { left: auto; right: clamp(2px, 1vw, 18px); }
+.margin-hearts svg:nth-child(2) { top: 62%; animation-delay: -4s; }
+.margin-hearts svg:nth-child(3) { top: 92%; animation-delay: -5.5s; }
+.margin-hearts svg:nth-child(4) { top: 28%; animation-delay: -1.5s; }
+@keyframes margin-heart-rise {
+  0%, 75%, 100% { opacity: 0; }
+  20%, 48% { opacity: .55; }
+  0% { transform: translateY(14px) rotate(-13deg); }
+  75%, 100% { transform: translateY(-68px) rotate(15deg); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .margin-hearts, .heart-burst { display: none; }
+}

@@ -1,3 +1,4 @@
+import { HeartBurst } from "../FloatingDecorations/FloatingDecorations";
 import { Heart } from "lucide-react";
 import { nickname } from "../../data/letterContent";
 import kitkat from "../../assets/kitkat.svg";
@@ -53,6 +54,7 @@ export default function Envelope({ opening, onOpen }) {
       aria-label={"Open the envelope for " + nickname}
       disabled={opening}
     >
+      {opening && <HeartBurst />}
       <span className="graph-scrap" aria-hidden="true" />
       <Bouquet />
       <span className="airmail" aria-hidden="true">

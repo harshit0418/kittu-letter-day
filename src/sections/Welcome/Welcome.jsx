@@ -1,6 +1,6 @@
 import { MailOpen, Heart, Send } from "lucide-react";
 import Envelope from "../../components/Envelope/Envelope";
-import FloatingDecorations from "../../components/FloatingDecorations/FloatingDecorations";
+import FloatingDecorations, { HeartBurst } from "../../components/FloatingDecorations/FloatingDecorations";
 import { nickname, story } from "../../data/letterContent";
 import "./Welcome.css";
 export default function Welcome({ opening, onOpen }) {
@@ -19,7 +19,8 @@ export default function Welcome({ opening, onOpen }) {
             <Heart className="title-heart" aria-hidden="true" />
           </h1>
           <p className="intro-text">{story.welcome.intro}</p>
-          <button className="primary" onClick={onOpen} disabled={opening}>
+          <button className="primary heart-source" onClick={onOpen} disabled={opening}>
+            {opening && <HeartBurst />}
             <MailOpen size={19} />
             {opening ? "Opening…" : story.welcome.button}
           </button>

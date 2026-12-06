@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import { MotionConfig, useReducedMotion } from "framer-motion";
+import { MarginHearts } from "./components/FloatingDecorations/FloatingDecorations";
 import MusicPlayer from "./components/MusicPlayer/MusicPlayer";
 import Welcome from "./sections/Welcome/Welcome";
 import LoveLetter from "./sections/LoveLetter/LoveLetter";
@@ -46,6 +47,7 @@ export default function App() {
           <Welcome opening={phase === "opening"} onOpen={openEnvelope} />
         ) : (
           <div className="journey">
+            <MarginHearts />
             <LoveLetter />
             <Memories />
             <Reasons />
