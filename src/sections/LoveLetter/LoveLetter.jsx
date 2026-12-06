@@ -19,9 +19,9 @@ export default function LoveLetter() {
         <article className="stationery">
           <span className="tape" />
           <p className="salutation">{story.letter.greeting}</p>
-          {story.letter.paragraphs.map((p) => (
+          {story.letter.paragraphs.map((p, index) => (
             <motion.p key={p} {...reveal}>
-              {p}
+              {index < 2 ? <strong>{p}</strong> : p}
             </motion.p>
           ))}
           <p className="signature">
