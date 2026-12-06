@@ -28,8 +28,8 @@ export const story = {
   distance: {
     title: "I wish distance had an undo button.",
     paragraphs: [
-      "Aaj tumhara haath pakad ke yeh chitthi deni thi. I’m sorry the seat beside you has to stay empty today.",
-      "If you miss me while you read this, call me. Read me your favourite line, or just keep me on the phone while you make chai. I’d love either one. I’m here, and I love you.",
+      "Aaj tumhara haath pakad ke yeh chitthi deni thi, but nhii de paya. Sorry babyy. Jab tum yeh padh rhii hogi na, mein tumhare paas nhii hounga. But next time pakka, tumhara haath pakad ke hi dunga.",
+      "Aur agar yeh letter padhte padhte tumhe meri yaad aa jayee, tohh call krna mujhe. Ek baar pyaar se bhdwa bol dena, ya phirr bss has dena. Aur wohh jo beech beech mein gaana gaati ho na, waise hi kuch gaa dena. Ya jaise call pe kiss krti ho, waise ek kiss kr dena… taaki mujhe phir se pta chale what i have won in my life.",
     ],
   },
   poem: {
