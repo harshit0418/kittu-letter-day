@@ -1,3 +1,5 @@
+@import "@fontsource/caveat/latin-700.css";
+
 .letter-section {
   background: #f5e4df url("/assets/textures/grain.png");
 }
@@ -19,8 +21,11 @@
   transform: rotate(-3deg);
 }
 .stationery p {
-  font: 500 clamp(1.42rem, 2.4vw, 1.7rem) / 1.45 var(--hand);
+  font: 700 clamp(1.42rem, 2.4vw, 1.7rem) / 1.45 var(--hand);
   margin-bottom: 18px;
+}
+.stationery strong {
+  font-weight: inherit;
 }
 .stationery .salutation,
 .stationery .signature {
