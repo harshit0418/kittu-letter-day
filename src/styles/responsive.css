@@ -43,9 +43,6 @@
   .prints {
     gap: 34px;
   }
-  .polaroid {
-    width: min(275px, 83%);
-  }
 }
 @media (max-height: 700px) and (min-width: 760px) {
   .welcome-grid {

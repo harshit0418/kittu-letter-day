@@ -1,5 +1,6 @@
 import { Heart } from "lucide-react";
 import { nickname } from "../../data/letterContent";
+import kitkat from "../../assets/kitkat.svg";
 import annotationArrow from "../../assets/annotation-arrow.svg";
 import "./Envelope.css";
 
@@ -10,14 +11,14 @@ function Cosmos({ x, y, scale = 1, angle = 0 }) {
         <g key={i} transform={`rotate(${i * 45})`}>
           <path
             d="M0 1C-6-2-15-13-13-23Q-12-28-9-25Q-7-33-3-28Q0-35 3-28Q10-32 9-23C12-17 7-5 0 1Z"
-            fill={["#d97e87", "#efa1a4", "#e68f94"][i % 3]}
-            stroke="#b16a70"
+            fill={["#e5ad35", "#f7d765", "#efc64b"][i % 3]}
+            stroke="#af8435"
             strokeWidth=".8"
           />
           <path
             d="M0-2Q-5-11-7-21M1-5Q3-14 3-23"
             fill="none"
-            stroke="#bb737d"
+            stroke="#c89542"
             strokeWidth="1"
           />
         </g>
@@ -66,6 +67,7 @@ export default function Envelope({ opening, onOpen }) {
           <i>♡</i>
         </span>
       </span>
+      <img className="envelope-treat" src={kitkat} alt="" />
       <span className="postage" aria-hidden="true">
         <span>LOVE POST</span>
         <svg viewBox="0 0 65 52">

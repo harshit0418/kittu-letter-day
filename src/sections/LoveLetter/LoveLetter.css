@@ -35,3 +35,38 @@
 .stationery .signature {
   margin: 20px 0 0;
 }
+
+.letter-gift {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 20px;
+  margin: 28px 0 0;
+  padding-top: 16px;
+  border-top: 1px dashed #d2b6a5;
+}
+.letter-gift-art {
+  position: relative;
+  width: 112px;
+  height: 92px;
+  flex: none;
+}
+.letter-gift-art .bouquet {
+  top: 0;
+  left: 2px;
+  width: 65px;
+  height: 86px;
+}
+.letter-gift-art img {
+  position: absolute;
+  width: 78px;
+  right: 0;
+  bottom: 4px;
+  transform: rotate(-8deg);
+  filter: drop-shadow(1px 2px 1px #763c3c40);
+}
+.letter-gift figcaption {
+  flex: 1 1 170px;
+  font: 700 1.5rem/1.25 var(--hand);
+  color: var(--berry);
+}

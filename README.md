@@ -29,7 +29,7 @@ npm run preview
 | Photo order, filenames, captions and image descriptions | `src/data/memories.js` |
 | Music filename or track title | The `music` object in `src/data/letterContent.js` |
 
-**Photos.** Replace `public/assets/photos/photo-1.jpg`, `photo-2.jpg` and `photo-3.jpg` with personal photographs. The starter images are illustrations. Edit each caption and alt text to describe the real picture. Additional entries in the memories array appear automatically. Paths start at `assets/`. Portrait and landscape images both fill the same 8:7 print area, so check the crop on a phone.
+**Photos.** The four JPEGs in `public/assets/photos/` appear as portrait prints. Replace a numbered file to change its photo, or edit `src/data/memories.js` to change the order, captions and descriptions. Each print shows the full photograph.
 
 **Music.** The project includes an original short instrumental called *Little Waltz*. Replace `public/assets/music/little-waltz.mp3` with an MP3 you have permission to share, or put a different filename in that folder and update `music.path`. Set `music.title` to the new title. The player loops the track and supports play, pause, mute and unmute.
 
@@ -65,13 +65,15 @@ kittu-letter-day/
 │   │   │   ├── README.md
 │   │   │   ├── photo-1.jpg
 │   │   │   ├── photo-2.jpg
-│   │   │   └── photo-3.jpg
+│   │   │   ├── photo-3.jpg
+│   │   │   └── photo-4.jpg
 │   │   └── textures/
 │   │       └── grain.png
 │   └── favicon.svg
 ├── src/
 │   ├── assets/
-│   │   └── annotation-arrow.svg
+│   │   ├── annotation-arrow.svg
+│   │   └── kitkat.svg
 │   ├── components/
 │   │   ├── Envelope/
 │   │   │   ├── Envelope.css

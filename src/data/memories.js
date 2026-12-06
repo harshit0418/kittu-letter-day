@@ -1,18 +1,22 @@
-// Replace the illustrations with your photographs, then describe each photo in alt.
 export const memories = [
   {
     src: "assets/photos/photo-1.jpg",
-    caption: "Saving this spot for us.",
-    alt: "Illustrated placeholder with a little flower",
+    caption: "Hum dono, ek frame mein.",
+    alt: "Black-and-white selfie of us sitting shoulder to shoulder in glasses.",
   },
   {
     src: "assets/photos/photo-2.jpg",
-    caption: "One for a day we choose.",
-    alt: "Illustrated placeholder with two cups of tea",
+    caption: "Do coffees aur thode fries.",
+    alt: "Two cups of coffee, a plate of fries and a bouquet on the café table.",
   },
   {
     src: "assets/photos/photo-3.jpg",
-    caption: "Room for our next hello.",
-    alt: "Illustrated placeholder with a moon and stars",
+    caption: "Bas aise hi haath pakde rehna.",
+    alt: "Our hands resting together beside a bouquet wrapped in pink paper.",
+  },
+  {
+    src: "assets/photos/photo-4.jpg",
+    caption: "Thoda aur paas, please.",
+    alt: "A close-up selfie with our heads leaning together.",
   },
 ];

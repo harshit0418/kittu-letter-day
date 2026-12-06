@@ -17,8 +17,8 @@ function Print({ item }) {
       ) : (
         <img
           loading="lazy"
-          width="480"
-          height="420"
+          width="660"
+          height="1174"
           src={assetPath(item.src)}
           alt={item.alt}
           onError={() => setFailed(true)}

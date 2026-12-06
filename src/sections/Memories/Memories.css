@@ -2,14 +2,15 @@
   background: #f9eee0 url("/assets/textures/grain.png");
 }
 .prints {
-  display: flex;
+  display: grid;
+  grid-template-columns: minmax(0, 275px);
   justify-content: center;
   gap: clamp(16px, 3vw, 44px);
-  flex-wrap: wrap;
+  align-items: start;
   padding: 18px 0;
 }
 .polaroid {
-  width: min(260px, 85%);
+  width: 100%;
   background: #fffaf1;
   padding: 12px 12px 18px;
   position: relative;
@@ -17,7 +18,7 @@
   transform: rotate(-4deg);
   transition: transform 0.25s;
 }
-.polaroid:nth-child(2) {
+.polaroid:nth-child(even) {
   transform: rotate(3deg);
 }
 .polaroid:nth-child(3) {
@@ -33,8 +34,9 @@
   display: block;
   width: 100%;
   height: auto;
-  aspect-ratio: 8/7;
-  object-fit: cover;
+  aspect-ratio: 9/16;
+  object-fit: contain;
+  background: #f5e8dd;
 }
 .photo-fallback {
   display: grid;
@@ -50,4 +52,11 @@
   .polaroid:hover {
     transform: translateY(-5px) rotate(0);
   }
+}
+
+@media (min-width: 640px) {
+  .prints { grid-template-columns: repeat(2, minmax(0, 245px)); }
+}
+@media (min-width: 1000px) {
+  .prints { grid-template-columns: repeat(4, minmax(0, 245px)); }
 }

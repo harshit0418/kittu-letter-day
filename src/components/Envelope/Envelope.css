@@ -233,3 +233,13 @@
 .opening .airmail {
   transform: translateY(-5px) rotate(-4deg);
 }
+
+.envelope-treat {
+  position: absolute;
+  left: 13%;
+  bottom: 12%;
+  width: 26%;
+  transform: rotate(10deg);
+  filter: drop-shadow(1px 3px 2px #70314040);
+  pointer-events: none;
+}

@@ -1,6 +1,8 @@
 import { motion } from "framer-motion";
 import { story } from "../../data/letterContent";
 import { useScrollReveal } from "../../hooks/useScrollReveal";
+import { Bouquet } from "../../components/Envelope/Envelope";
+import kitkat from "../../assets/kitkat.svg";
 import "./LoveLetter.css";
 export default function LoveLetter() {
   const reveal = useScrollReveal();
@@ -27,6 +29,13 @@ export default function LoveLetter() {
           <p className="signature">
             {story.letter.signature} <span aria-hidden="true">♡</span>
           </p>
+          <figure className="letter-gift">
+            <div className="letter-gift-art" aria-hidden="true">
+              <Bouquet />
+              <img src={kitkat} alt="" />
+            </div>
+            <figcaption>P.S. Yeh peele phool aur KitKat, dono tumhare. ♡</figcaption>
+          </figure>
         </article>
       </div>
     </section>
