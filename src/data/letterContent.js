@@ -34,10 +34,10 @@ export const story = {
   poem: {
     title: `Thodi si shayari, for ${nickname}.`,
     lines: [
-      "तेरे नाम की चिट्ठी तह करते हुए,",
-      "एक कोना ज़रा खाली छोड़ दिया।",
-      "जब मिलेंगे, वहीं तारीख़ लिखेंगे,",
-      "आज के लिए एक दिल बना दिया।",
+      "Chitthi ki teh mein ek peela phool chhupa doon kya?",
+      "Tum paas hoti toh jo kehta, aaj likh ke bata doon kya?",
+      "Agli baar jab coffee khatam ho aur tum ghadi dekho,",
+      "“Abhi na jao chhod kar…” dheere se gaa doon kya?",
     ],
   },
   final: {

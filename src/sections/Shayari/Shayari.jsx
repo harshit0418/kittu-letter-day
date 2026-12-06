@@ -12,7 +12,7 @@ export default function Shayari() {
           <span className="tape" />
           <p className="postal">A verse in the margin</p>
           <h2>{story.poem.title}</h2>
-          <div className="verse" lang="hi">
+          <div className="verse" lang="hi-Latn">
             {story.poem.lines.map((line) => (
               <p key={line}>{line}</p>
             ))}
