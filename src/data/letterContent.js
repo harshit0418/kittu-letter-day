@@ -44,11 +44,12 @@ export const story = {
   final: {
     title: `Wait ${nickname}… one last thing.`,
     button: "Open your final surprise",
-    greeting: "Come here, you.",
+    greeting: `Suno na, ${nickname} jii…`,
     paragraphs: [
-      "If I had one wish today, I’d ask for the few minutes it takes you to read a letter. I’d spend every one of them sitting next to you.",
-      "Until I can give you a real letter and a real hug, here’s a little piece of my heart.",
+      "Us din coffee pe tum mere bagal mein baithi thi na, mann hai kisi din phir waise hi baithun. Tum baat krte krte beech mein koi gaana gaane lago aur iss baar mein bhi gaa du, “Pal pal dil ke paas, tum rehti ho.” Sur galat lage toh has lena, par mera haath mat chhodna.",
+      "Yk, it’s just the start of our journey, aur mein sach mein tumhare saath isse aur aage le jaana chahta hu. Abhi toh bahut saare moments banane haii saath mein. Kisi din tumhari pasand ki jagah pe jaana hai, kisi din bina koi plan banaye nikalna hai. Aur kabhi bss tumhare bagal mein baith ke ek KitKat share krni hai.",
+      "Aur haan, in sab ke beech tumse bahutt pyaar krna haii. Itna ki kabhi aise hi kisi random din tumhe dekh ke bol du, “Yaad hai woh letter jisme maine tumse girlfriend banne ko pucha tha?” Aur iss baar tumhara jawaab sunne ke liye mein wahin hounga, bilkul tumhare paas.",
     ],
-    signature: "Forever yours. ❤️",
+    signature: "Hamesha tumhara, Harshit ❤️",
   },
 };
