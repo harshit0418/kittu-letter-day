@@ -11,7 +11,7 @@ export const reasons = [
   ],
   [
     "Us din ki coffee",
-    "Pehli date ki coffee ka review chahiye? Best coffee of my life. Taste kaisa tha, woh mat poochhna. Mujhe toh saamne baithi ladki yaad hai.",
+    "Pehli date ki coffee ka review chahiye? Best coffee of my life. Taste kaisa tha, woh mat poochhna. Mujhe toh bagal mein baithi ldki yaad hai.",
   ],
   [
     "Mere haath mein tumhara haath",
