@@ -1,0 +1,36 @@
+@keyframes drift {
+  0%,
+  100% {
+    transform: translateY(0) rotate(-4deg);
+  }
+  50% {
+    transform: translateY(-9px) rotate(4deg);
+  }
+}
+@keyframes fall {
+  0% {
+    transform: translate(0, -10px) rotate(0);
+    opacity: 0;
+  }
+  20%,
+  75% {
+    opacity: 0.55;
+  }
+  100% {
+    transform: translate(22px, 65px) rotate(65deg);
+    opacity: 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}

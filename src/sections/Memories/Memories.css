@@ -1,0 +1,53 @@
+.album {
+  background: #f9eee0 url("/assets/textures/grain.png");
+}
+.prints {
+  display: flex;
+  justify-content: center;
+  gap: clamp(16px, 3vw, 44px);
+  flex-wrap: wrap;
+  padding: 18px 0;
+}
+.polaroid {
+  width: min(260px, 85%);
+  background: #fffaf1;
+  padding: 12px 12px 18px;
+  position: relative;
+  box-shadow: 1px 5px 11px #6a494630;
+  transform: rotate(-4deg);
+  transition: transform 0.25s;
+}
+.polaroid:nth-child(2) {
+  transform: rotate(3deg);
+}
+.polaroid:nth-child(3) {
+  transform: rotate(-2deg);
+}
+.polaroid .tape {
+  left: calc(50% - 38px);
+  top: -10px;
+  transform: rotate(-5deg);
+}
+.polaroid img,
+.photo-fallback {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 8/7;
+  object-fit: cover;
+}
+.photo-fallback {
+  display: grid;
+  place-items: center;
+  background: #f2d8ce;
+}
+.polaroid figcaption {
+  text-align: center;
+  font: 1.5rem/1.25 var(--hand);
+  padding-top: 12px;
+}
+@media (hover: hover) {
+  .polaroid:hover {
+    transform: translateY(-5px) rotate(0);
+  }
+}

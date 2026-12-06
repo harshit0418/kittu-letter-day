@@ -1,0 +1,45 @@
+.player {
+  position: relative;
+  display: flex;
+  align-items: center;
+  background: #fff8f5;
+  border: 1px solid var(--line);
+  border-radius: 24px;
+  color: var(--berry);
+}
+.player button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: none;
+  border: 0;
+  min-height: 44px;
+  gap: 8px;
+  padding: 0 13px;
+  border-radius: 22px;
+  font-size: 0.88rem;
+  font-weight: 600;
+}
+.player .mute {
+  width: 44px;
+  padding: 0;
+  position: relative;
+}
+.mute:before {
+  content: "";
+  height: 16px;
+  width: 1px;
+  background: var(--line);
+  position: absolute;
+  left: 0;
+}
+.player small {
+  position: absolute;
+  right: 0;
+  top: 104%;
+  width: 200px;
+  padding: 7px;
+  background: var(--cream);
+  text-align: center;
+  box-shadow: 0 2px 8px #50233522;
+}

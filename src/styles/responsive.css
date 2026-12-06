@@ -1,0 +1,62 @@
+@media (max-width: 759px) {
+  .wrap {
+    width: min(calc(100% - 40px), 570px);
+  }
+  .barinner {
+    min-height: 60px;
+  }
+  .welcome {
+    min-height: calc(100svh - 61px);
+  }
+  .welcome-grid {
+    padding-top: 32px;
+    gap: 4px;
+  }
+  .intro h1 {
+    margin: 15px 0;
+  }
+  .intro h1 br {
+    display: none;
+  }
+  .intro h1 em:before {
+    content: " ";
+  }
+  .intro h1 {
+    font-size: clamp(3.2rem, 11.8vw, 5rem);
+  }
+  .intro-text {
+    max-width: 420px;
+    font-size: 1rem;
+  }
+  .intro .primary {
+    margin-top: 19px;
+  }
+  .mail-art {
+    max-width: 430px;
+  }
+  .delivery {
+    padding: 13px 0;
+  }
+  .ps {
+    margin-top: 13px;
+  }
+  .prints {
+    gap: 34px;
+  }
+  .polaroid {
+    width: min(275px, 83%);
+  }
+}
+@media (max-height: 700px) and (min-width: 760px) {
+  .welcome-grid {
+    padding-block: 32px;
+  }
+  .mail-art {
+    max-width: 460px;
+  }
+}
+@media (min-width: 760px) and (max-width: 980px) {
+  .intro h1 {
+    font-size: clamp(3.8rem, 8vw, 5rem);
+  }
+}

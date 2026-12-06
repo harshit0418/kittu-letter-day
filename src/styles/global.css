@@ -1,0 +1,162 @@
+* {
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 86px;
+}
+body {
+  margin: 0;
+  font: 1rem/1.65 var(--sans);
+  color: var(--ink);
+  background: var(--blush) url("/assets/textures/grain.png");
+}
+button,
+a {
+  font: inherit;
+  color: inherit;
+}
+button {
+  cursor: pointer;
+}
+button:focus-visible,
+a:focus-visible {
+  outline: 3px solid #6f366e;
+  outline-offset: 5px;
+}
+button {
+  touch-action: manipulation;
+}
+h1,
+h2,
+h3,
+p,
+figure {
+  margin: 0;
+}
+button svg {
+  flex-shrink: 0;
+}
+h1,
+h2 {
+  font-family: var(--serif);
+  font-weight: 500;
+  line-height: 1.13;
+  letter-spacing: -0.045em;
+}
+h2 {
+  font-size: clamp(2.35rem, 5vw, 4rem);
+  text-wrap: balance;
+}
+button:disabled {
+  cursor: default;
+}
+.hand {
+  font: 1.6rem/1.25 var(--hand);
+}
+.postal {
+  font: 600 0.76rem/1.4 var(--sans);
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  color: var(--berry);
+}
+.wrap {
+  width: min(1120px, calc(100% - 48px));
+  margin-inline: auto;
+}
+.chapter {
+  padding: clamp(60px, 9vw, 120px) 0;
+}
+.primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  border: 1px solid #7c2a44;
+  border-radius: 7px;
+  background: var(--berry);
+  color: #fff8f3;
+  font-weight: 650;
+  padding: 13px 24px;
+  min-height: 50px;
+  box-shadow: 0 3px 0 #66253c;
+  transition:
+    transform 0.16s,
+    background 0.16s;
+}
+.primary:hover {
+  background: #76223d;
+  transform: translateY(-2px);
+}
+.primary:active {
+  transform: translateY(1px);
+}
+.bar {
+  position: sticky;
+  top: 0;
+  z-index: 15;
+  background: #fff8f3f5;
+  border-bottom: 1px solid var(--line);
+}
+.barinner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  min-height: 72px;
+}
+.mast {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font: italic 600 1.55rem var(--serif);
+  letter-spacing: -0.055em;
+  color: var(--berry);
+}
+.mast img {
+  width: 34px;
+  transform: rotate(-9deg);
+}
+.journey {
+  background: var(--cream) url("/assets/textures/grain.png");
+}
+.chapter-title {
+  text-align: center;
+  margin: 0 auto 38px;
+}
+.chapter-title .postal {
+  margin-bottom: 14px;
+}
+.tape {
+  position: absolute;
+  width: 76px;
+  height: 23px;
+  background: repeating-linear-gradient(
+    110deg,
+    #f4dfa7b0 0 5px,
+    #f6e6c6b0 5px 10px
+  );
+  clip-path: polygon(
+    2% 0,
+    100% 0,
+    98% 20%,
+    100% 42%,
+    96% 75%,
+    99% 100%,
+    0 100%,
+    3% 72%,
+    0 46%,
+    3% 22%
+  );
+  pointer-events: none;
+}
+.sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+.reader-start:focus {
+  outline: 0;
+}

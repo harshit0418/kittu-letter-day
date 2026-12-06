@@ -1,0 +1,32 @@
+.letter-section {
+  background: #f5e4df url("/assets/textures/grain.png");
+}
+.stationery {
+  position: relative;
+  background: #fff9ec url("/assets/textures/grain.png");
+  border: 1px solid #decbb7;
+  max-width: 700px;
+  padding: clamp(24px, 6vw, 66px);
+  margin: 0 auto;
+  box-shadow:
+    3px 5px 0 -2px #fffcf6,
+    4px 6px 0 -2px #d3baac,
+    0 10px 26px #945f5c15;
+}
+.stationery .tape {
+  left: calc(50% - 38px);
+  top: -12px;
+  transform: rotate(-3deg);
+}
+.stationery p {
+  font: 500 clamp(1.42rem, 2.4vw, 1.7rem) / 1.45 var(--hand);
+  margin-bottom: 18px;
+}
+.stationery .salutation,
+.stationery .signature {
+  font-size: 2.15rem;
+  color: var(--berry);
+}
+.stationery .signature {
+  margin: 20px 0 0;
+}

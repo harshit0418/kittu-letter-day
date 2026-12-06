@@ -1,0 +1,43 @@
+.floaters {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+.floaters svg,
+.floaters i {
+  position: absolute;
+  color: #c88797;
+  animation: drift 6s ease-in-out infinite;
+}
+.floaters svg:nth-child(1) {
+  top: 10%;
+  left: 46%;
+  width: 14px;
+}
+.floaters svg:nth-child(2) {
+  top: 78%;
+  left: 54%;
+  width: 17px;
+  animation-delay: -2s;
+}
+.floaters svg:nth-child(3) {
+  top: 24%;
+  right: 4%;
+  width: 10px;
+  animation-delay: -3s;
+}
+.floaters i {
+  width: 6px;
+  height: 11px;
+  border-radius: 80% 0;
+  background: #d88a9a;
+  top: 61%;
+  left: 4%;
+  animation: fall 9s infinite;
+}
+.floaters i:last-child {
+  left: 94%;
+  top: 71%;
+  animation-delay: -4s;
+}

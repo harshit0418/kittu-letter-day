@@ -1,0 +1,27 @@
+{
+  "name": "kittu-letter-day",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "dependencies": {
+    "@fontsource/caveat": "5.2.8",
+    "@fontsource/dm-sans": "5.2.8",
+    "@fontsource/playfair-display": "5.2.8",
+    "framer-motion": "15.0.1",
+    "lucide-react": "0.552.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^5.1.1",
+    "vite": "^7.3.0"
+  }
+}

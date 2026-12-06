@@ -1,0 +1,13 @@
+.divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  color: #ab6d7d;
+}
+.divider:before,
+.divider:after {
+  content: "";
+  width: 48px;
+  border-top: 1px dashed #c9959d;
+}

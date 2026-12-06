@@ -1,0 +1,30 @@
+.finale {
+  text-align: center;
+  background: #f3d9dc url("/assets/textures/grain.png");
+}
+.final-inner {
+  max-width: 720px;
+}
+.final-heart {
+  color: var(--rose);
+  fill: #edbbc1;
+  transform: rotate(-9deg);
+}
+.finale h2 {
+  margin: 17px 0 28px;
+}
+.final-note {
+  max-width: 570px;
+  padding: clamp(25px, 5vw, 45px);
+  margin: 36px auto 0;
+  background: #fff8e9 url("/assets/textures/grain.png");
+  box-shadow: 0 4px 12px #713c4922;
+  text-align: left;
+}
+.final-note p {
+  margin-top: 15px;
+}
+.final-note .hand {
+  color: var(--berry);
+  font-size: 2rem;
+}

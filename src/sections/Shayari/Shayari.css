@@ -1,0 +1,38 @@
+.poem {
+  background: #eee1d5 url("/assets/textures/grain.png");
+}
+.verse-paper {
+  position: relative;
+  max-width: 760px;
+  margin: auto;
+  padding: clamp(28px, 6vw, 70px) 18px;
+  text-align: center;
+  background: #fff6e4 url("/assets/textures/grain.png");
+  box-shadow: 0 7px 14px #7e574d1f;
+}
+.verse-paper:after {
+  content: "";
+  position: absolute;
+  top: 99%;
+  height: 8px;
+  left: 0;
+  right: 0;
+  background: linear-gradient(-45deg, transparent 50%, #fff6e4 51%) 0 0/12px
+    12px repeat-x;
+}
+.verse-paper .tape {
+  left: 12%;
+  top: -8px;
+  transform: rotate(-10deg);
+}
+.verse-paper h2 {
+  font-size: clamp(2.1rem, 4vw, 3.4rem);
+  margin-top: 13px;
+}
+.verse {
+  margin: 26px 0;
+  color: #824357;
+  font-family: Georgia, serif;
+  font-size: clamp(1.12rem, 3vw, 1.6rem);
+  line-height: 1.95;
+}

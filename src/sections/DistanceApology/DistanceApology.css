@@ -1,0 +1,31 @@
+.distance {
+  background: #493745 url("/assets/textures/grain.png");
+  color: #fff5e7;
+  text-align: center;
+}
+.sky-letter {
+  max-width: 690px;
+}
+.sky {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  color: #f0cc98;
+  margin-bottom: 28px;
+}
+.sky svg {
+  stroke-width: 1.15;
+}
+.sky svg:last-child {
+  transform: translateY(-15px);
+}
+.distance h2 {
+  margin-bottom: 25px;
+}
+.distance p {
+  color: #f7e1df;
+  max-width: 590px;
+  margin: 16px auto 0;
+  font-size: 1.08rem;
+}

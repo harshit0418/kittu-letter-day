@@ -1,0 +1,235 @@
+.mail-art {
+  display: block;
+  position: relative;
+  width: min(100%, 540px);
+  aspect-ratio: 1.22;
+  margin: auto;
+  padding: 0;
+  border: 0;
+  color: var(--berry);
+  background: transparent;
+  isolation: isolate;
+  perspective: 1000px;
+  container-type: inline-size;
+}
+.graph-scrap {
+  position: absolute;
+  left: 24%;
+  top: 16%;
+  width: 60%;
+  height: 65%;
+  transform: rotate(11deg);
+  background-color: #fbefd9;
+  background-image:
+    linear-gradient(#bcaea44d 1px, transparent 1px),
+    linear-gradient(90deg, #bcaea44d 1px, transparent 1px);
+  background-size: 14px 14px;
+  box-shadow: 1px 5px 7px #592d3722;
+}
+.bouquet {
+  position: absolute;
+  left: 6%;
+  top: -1%;
+  width: 39%;
+  height: 56%;
+  transform: rotate(-18deg);
+  filter: drop-shadow(2px 3px 1px #78414a22);
+}
+.airmail {
+  position: absolute;
+  top: 28%;
+  left: 8%;
+  width: 80%;
+  height: 52%;
+  border-radius: 4px;
+  transform: rotate(-8deg);
+  background: repeating-linear-gradient(
+    132deg,
+    #ab5664 0 10px,
+    #fff0dc 10px 20px,
+    #8b9da5 20px 30px,
+    #fff0dc 30px 40px
+  );
+  box-shadow:
+    1px 11px 15px -6px #66434c75,
+    1px 22px 30px -9px #7645543d;
+  transition: transform 0.35s;
+  transform-style: preserve-3d;
+}
+.mail-art:hover .airmail {
+  transform: translateY(-3px) rotate(-6deg);
+}
+.mail-paper,
+.flap,
+.bottomfold {
+  position: absolute;
+  inset: 5px;
+  background: #f5c7c5 url("/assets/textures/grain.png");
+  border-radius: 2px;
+}
+.bottomfold {
+  background:
+    linear-gradient(30deg, transparent 49.6%, #dba5a699 50%, transparent 50.5%)
+      left bottom/50% 82% no-repeat,
+    linear-gradient(-30deg, transparent 49.6%, #dba5a699 50%, transparent 50.5%)
+      right bottom/50% 82% no-repeat;
+  pointer-events: none;
+}
+.flap {
+  z-index: 2;
+  transform-origin: top;
+  filter: drop-shadow(0 3px 1px #aa747277);
+  background: none;
+  transition: transform 0.57s ease-in-out;
+}
+.flap:before {
+  content: "";
+  display: block;
+  width: 100%;
+  height: 100%;
+  background: #f8d3cd url("/assets/textures/grain.png");
+  clip-path: polygon(0 0, 100% 0, 53% 58%, 50% 61%, 47% 58%);
+}
+.wax {
+  position: absolute;
+  z-index: 3;
+  left: 42%;
+  top: 43%;
+  width: 17%;
+  aspect-ratio: 1;
+  display: grid;
+  place-items: center;
+  border-radius: 47% 51% 43% 49%;
+  color: #f5adb1;
+  background: radial-gradient(
+    ellipse at 37% 27%,
+    #ce7681,
+    #af4859 58%,
+    #953747 82%
+  );
+  border: 3px solid #b65261;
+  box-shadow:
+    inset 1px 2px 3px #eda9a0,
+    2px 4px 3px #905e5d73;
+  transition: opacity 0.2s;
+}
+.wax:before {
+  position: absolute;
+  content: "";
+  inset: 8%;
+  border: 1px solid #d78788;
+  border-radius: 49%;
+  box-shadow: inset 1px 1px 2px #944455;
+}
+.wax svg {
+  width: 54%;
+  height: 54%;
+  filter: drop-shadow(1px 1px 0 #8c3b4c);
+}
+.address {
+  position: absolute;
+  z-index: 3;
+  left: 8%;
+  bottom: 8%;
+  font: 500 clamp(1.1rem, 6cqw, 2rem) / 1 var(--hand);
+  transform: rotate(2deg);
+  color: #864e54;
+}
+.address i {
+  margin-left: 4px;
+  font-size: 0.75em;
+}
+.postage {
+  position: absolute;
+  top: 12%;
+  right: 9%;
+  width: 16%;
+  aspect-ratio: 0.81;
+  padding: 2% 1.6%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-evenly;
+  background: #fff5db;
+  color: #7f5754;
+  transform: rotate(9deg);
+  filter: drop-shadow(1px 1px 1px #7d5b56);
+  mask:
+    radial-gradient(
+        circle at 3px 3px,
+        transparent 2px,
+        #000 2.7px
+      ) -3px -3px/8px
+      8px repeat,
+    linear-gradient(#000 0 0) center/calc(100% - 8px) calc(100% - 8px) no-repeat;
+}
+.postage:before {
+  content: "";
+  position: absolute;
+  inset: 9%;
+  border: 1px solid #aa8c77;
+  background: #eadbc0;
+  z-index: -1;
+}
+.postage svg {
+  width: 85%;
+  height: 63%;
+}
+.postage span,
+.postage small {
+  font: 600 clamp(0.37rem, 1.55cqw, 0.53rem) / 1 var(--sans);
+  letter-spacing: 0.12em;
+}
+.postmark {
+  position: absolute;
+  top: 16%;
+  right: 21%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 15%;
+  aspect-ratio: 1;
+  border: 3px double #9b6d7199;
+  border-radius: 50%;
+  color: #95626c;
+  font: 600 clamp(0.4rem, 1.62cqw, 0.62rem) / 1.4 var(--sans);
+  letter-spacing: 0.1em;
+  transform: rotate(-15deg);
+  opacity: 0.88;
+}
+.postmark b {
+  font-size: 2.6em;
+  line-height: 1;
+}
+.graph-tape {
+  right: 20%;
+  bottom: 16%;
+  transform: rotate(-22deg);
+  width: 17%;
+  height: 6%;
+}
+.annotation {
+  position: absolute;
+  bottom: 2%;
+  right: 9%;
+  font: 500 clamp(1.15rem, 5cqw, 1.7rem) / 1 var(--hand);
+  transform: rotate(-5deg);
+  color: #8e5161;
+}
+.annotation img {
+  display: inline-block;
+  width: 16cqw;
+  height: 8cqw;
+  vertical-align: 5px;
+  margin-right: -8px;
+}
+.opening .flap {
+  transform: rotateX(159deg);
+}
+.opening .wax {
+  opacity: 0;
+}
+.opening .airmail {
+  transform: translateY(-5px) rotate(-4deg);
+}
