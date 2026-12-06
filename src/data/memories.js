@@ -1,12 +1,12 @@
 export const memories = [
   {
     src: "assets/photos/photo-1.jpg",
-    caption: "Hum dono, ek frame mein.",
+    caption: "me with my fav person(nazar mat lagana)",
     alt: "Black-and-white selfie of us sitting shoulder to shoulder in glasses.",
   },
   {
     src: "assets/photos/photo-2.jpg",
-    caption: "Do coffees aur thode fries.",
+    caption: "ngl the best coffee of my life",
     alt: "Two cups of coffee, a plate of fries and a bouquet on the café table.",
   },
   {
