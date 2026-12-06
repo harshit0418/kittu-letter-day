@@ -14,7 +14,7 @@ export const story = {
   letter: {
     greeting: `Dear ${nickname},`,
     paragraphs: [
-      "Happy Letter Writing Day, meri jaan. I kept getting stuck on the first line. If you were here, I’d have handed you the page by now and said, “Pehle padh toh lo.”",
+      "Happy Letter Writing Day, meri jaan. I kept getting stuck on the first line. If you were here, I’d have handed you the page by now and said, “apka letter kittu jii”",
       "I’m sorry I can’t give this to you in person today. Pehli baar you asked for something and i really wanted to give it to you in person but long distance sucks but you know what maybe there will be some day jab hum yeh sab day saath mein milkar manayenge tabtak ke liyee isse kaam chala lo",
       "Yk what i am very bad at expressing my feelings but tumhe har ek feeling ke baare mein batana chahta hu kaise couples ko dekh kr tumhari yaad aati haii ki kaash tum bhi pass hoti, kaise hamari pehli date ke baare mein sochkr khush hota rhta hu aur kaise is msg ko type krte hue teri ko tumhari kr rha hu because you once said bahutt disrespectful lgta haiii teri and all",
       "Pta nhii tumhare saath ek alag si vibe match huiii kuch alag sa hi pyaar hua hai ki meinn bss chahta hu ki yeh hamesha rahe tu hamesha rhe bss meri rahe aur kya hi bolun words mein explain nhii kr skta pr tumhe kabhi sach mein janna ho ki how much i love you just look into my eyes tumhe pta chalega",
