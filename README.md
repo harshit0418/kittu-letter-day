@@ -29,7 +29,7 @@ npm run preview
 | Photo order, filenames, captions and image descriptions | `src/data/memories.js` |
 | Music filename or track title | The `music` object in `src/data/letterContent.js` |
 
-**Photos.** The four JPEGs in `public/assets/photos/` appear as portrait prints. Replace a numbered file to change its photo, or edit `src/data/memories.js` to change the order, captions and descriptions. Each print shows the full photograph.
+**Photos.** The numbered JPEGs in `public/assets/photos/` appear as portrait prints. Replace a numbered file to change its photo, or edit `src/data/memories.js` to change the order, captions and descriptions. Each print shows the full photograph.
 
 **Music.** The project includes an original short instrumental called *Little Waltz*. Replace `public/assets/music/little-waltz.mp3` with an MP3 you have permission to share, or put a different filename in that folder and update `music.path`. Set `music.title` to the new title. The player loops the track and supports play, pause, mute and unmute.
 
@@ -66,7 +66,9 @@ kittu-letter-day/
 │   │   │   ├── photo-1.jpg
 │   │   │   ├── photo-2.jpg
 │   │   │   ├── photo-3.jpg
-│   │   │   └── photo-4.jpg
+│   │   │   ├── photo-4.jpg
+│   │   │   ├── photo-5.jpg
+│   │   │   └── photo-6.jpg
 │   │   └── textures/
 │   │       └── grain.png
 │   └── favicon.svg

@@ -19,4 +19,14 @@ export const memories = [
     caption: "Thoda aur paas, please.",
     alt: "A close-up selfie with our heads leaning together.",
   },
+  {
+    src: "assets/photos/photo-5.jpg",
+    caption: "mera pehla boquet",
+    alt: "A hand holding a bouquet of pink, yellow and white flowers.",
+  },
+  {
+    src: "assets/photos/photo-6.jpg",
+    caption: "chhote se box mein main, poori screen pe meri fav person",
+    alt: "A video call with Kittu smiling and my camera in the corner.",
+  },
 ];
